@@ -1,0 +1,7 @@
+﻿<config>
+	<!-- private IP -->
+	<server url="http://XXX-XXX-XXX/getList.php" />
+	<display id="1" fps="10" jefe="true" />
+	<!-- private IP -->
+	<firmas url="http://XXX-XXX-XXX/firmas" />
+</config>

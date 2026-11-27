@@ -1,0 +1,5 @@
+﻿<config>
+	<server url="http://localhost/multifirmas/getList.php" />
+	<display id="1" fps="10" jefe="true" />
+	<firmas url="http://localhost/multifirmas/firmas" />
+</config>

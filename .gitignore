@@ -1,0 +1,19 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+~$*
+
+# Adobe Flash / AIR local IDE state
+.settings/
+.actionScriptProperties
+.flexProperties
+
+# Packaged-AIR backup archive: contains the original (redacted elsewhere) signing certificate
+multifirmas.app.rar
+
+# Copies of other projects (never published)
+Copia de */
+Backup_old/
